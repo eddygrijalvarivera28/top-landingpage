@@ -141,10 +141,47 @@ padding: 8px;
 }
 
 .four{
-    background-color: #E5E7EB;   
+    padding: 128px 200px;
+}
+
+.four .square{
+    background-color: #3882F6;
+    display: flex;
+    padding: 32px 128px;
+    border-radius: 0.5em;
+    align-items: center;
+}
+
+
+
+.four .square .left{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.left #header{
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    
+}
+
+.left p{
+    padding: 0;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.693);
+}
+
+.right button{
+    background-color: #3882F6;
+    color: white;
+    padding: 0.5em 2.2em;
+    border: 2px solid white;
+    border-radius: 0.5em;
+    font-weight: bold;
 }
 
 .footer{
-    background-color: green;
-    height: 100px;
+    background-color: #1F2937;
 }
