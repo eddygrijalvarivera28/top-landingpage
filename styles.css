@@ -184,4 +184,7 @@ padding: 8px;
 
 .footer{
     background-color: #1F2937;
+    padding: 16px;
+    text-align: center;
+    color: white;
 }
